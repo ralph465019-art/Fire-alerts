@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fire Service Recruitment Alerts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; background: #f7f7f7; color: #333; }
+    header { background: #d32f2f; color: white; padding: 20px 0; text-align: center; }
+    header h1 { margin: 0; font-size: 2em; }
+    nav { text-align: center; margin: 10px 0; }
+    nav a { margin: 0 15px; color: white; text-decoration: none; font-weight: bold; }
+    section { padding: 50px 20px; max-width: 800px; margin: auto; }
+    h2 { color: #d32f2f; }
+    .cta-button { background: #d32f2f; color: white; padding: 15px 30px; border: none; border-radius: 5px; cursor: pointer; font-size: 1.1em; }
+    .form-group { margin-bottom: 15px; }
+    .form-group label { display: block; margin-bottom: 5px; }
+    .form-group input { width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    footer { background: #333; color: white; text-align: center; padding: 20px 0; margin-top: 50px; }
+    .faq-item { margin-bottom: 20px; }
+    .faq-item h4 { margin-bottom: 5px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Fire Service Recruitment Alerts</h1>
+  <nav>
+    <a href="#subscribe">Subscribe</a>
+    <a href="#how">How It Works</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="subscribe">
+  <h2>Subscribe for Monthly WhatsApp Alerts</h2>
+  <p>Never miss a firefighter recruitment opening! Get the latest updates delivered directly to your WhatsApp every month.</p>
+  
+  <form id="subscription-form">
+    <div class="form-group">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Your Name" required>
+    </div>
+    <div class="form-group">
+      <label for="phone">WhatsApp Number</label>
+      <input type="text" id="phone" placeholder="+1234567890" required>
+    </div>
+    <div class="form-group">
+      <label for="email">Email (optional)</label>
+      <input type="email" id="email" placeholder="you@example.com">
+    </div>
+    <!-- Placeholder for Stripe/PayPal payment button -->
+    <button type="submit" class="cta-button">Subscribe & Pay</button>
+  </form>
+</section>
+
+<section id="how">
+  <h2>How It Works</h2>
+  <ol>
+    <li>Subscribe and pay the monthly fee.</li>
+    <li>Provide your WhatsApp number.</li>
+    <li>Receive monthly alerts about firefighter recruitment opportunities.</li>
+  </ol>
+</section>
+
+<section id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <h4>Is this service legitimate?</h4>
+    <p>Yes! All alerts are based on publicly available recruitment information from official fire service websites.</p>
+  </div>
+  <div class="faq-item">
+    <h4>Can I cancel anytime?</h4>
+    <p>Yes, you can cancel your subscription at any time through your payment provider.</p>
+  </div>
+  <div class="faq-item">
+    <h4>How often will I receive alerts?</h4>
+    <p>Monthly, whenever new recruitment openings are announced.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>If you have any questions, reach out to us via email:</p>
+  <p><a href="mailto:info@fireservicealerts.com">info@fireservicealerts.com</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Fire Service Recruitment Alerts. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
